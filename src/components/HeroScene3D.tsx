@@ -199,7 +199,7 @@ export default function HeroScene3D() {
         >
           <div className="relative w-full h-full rounded-[20px] overflow-hidden bg-[#e8eef7] border border-[#0a192f]/10">
             <Image
-              src="/dharshani-profile.jpg"
+              src="/dharshani-profile.png"
               alt="Dharshani Sivapakasam"
               fill
               sizes="(max-width: 640px) 270px, 310px"
