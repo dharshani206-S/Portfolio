@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dharshani Sivapakasam — 3D Personal Portfolio
+
+A modern, responsive personal portfolio built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **Three.js** in a **Pearl White & Navy Blue** theme.
+
+## Features
+
+- **Interactive 3D Hero Portrait**: Unobstructed studio portrait with 3D perspective tilt, specular pearl sheen, and an ambient Three.js WebGL orbital halo.
+- **3D Tilt Cards**: Hardware-accelerated 3D perspective cards across Projects, Internships, Education, Skills, Achievements, and Contact.
+- **About Me & Resume Sections**: Showcases full-stack & AI-enabled projects, industry internships, education, filterable skills, and competition achievements.
+- **Direct Resume Download**: One-click PDF download (`public/Dharshani_Sivapakasam_Resume.pdf`).
+- **WhatsApp Quick Message**: Contact form sends pre-filled messages directly via WhatsApp alongside copy-to-clipboard email/phone actions.
+- **Mobile Responsive**: Optimized layout and touch-friendly interactions across mobile, tablet, and desktop.
+
+## Tech Stack
+
+- **Framework**: Next.js (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **3D & Graphics**: Three.js
+- **Icons**: Lucide React
 
 ## Getting Started
 
-First, run the development server:
+Run the development server locally:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the portfolio.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This portfolio is deployed on **Netlify**:
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Build command**: `npm run build`
+- **Publish directory**: `.next`
+- **Auto-deploy**: Connected to GitHub (`dharshani206-S/Portfolio`) on branch `main`.
